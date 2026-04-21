@@ -1,0 +1,68 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-family: 'Gilroy-Bold';
+}
+
+.container {
+    width: 943px;
+    margin: 0 auto;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul li {
+    list-style: none;
+    margin-top: 33px;
+    margin-bottom: 31px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #828282;
+}
+
+.nav_home {
+    color: black;
+}
+
+.head_main {
+    display: flex;
+    justify-content: space-between;
+    height: 188px;
+    align-items: center;
+}
+
+
+.head_name p {
+    font-size: 47px;
+    font-weight: 400;
+    color: black;
+}
+
+.head_work p {
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+.head_language p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #828282;
+}
+
+.head_language span {
+    color: black;
+}
+
+header img {
+    width: 943px;
+}
